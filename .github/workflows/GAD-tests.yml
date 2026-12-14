@@ -30,7 +30,7 @@ jobs:
           npm i
       - name: Install Playwright Browsers
         run: |
-          npx playwright install --with-deps chromium
+          npx playwright install --with-deps
       - name: Check GAD status
         run: |
           curl http://localhost:3000/api/about
